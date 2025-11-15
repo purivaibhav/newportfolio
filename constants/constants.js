@@ -1,20 +1,20 @@
-export const NAME = 'Muhammad Osama Javaid';
+export const NAME = 'Vaibhav Puri';
 
-export const DESIGNATION = `MERN Stack Developer | Open Source Contributor | Tech Blogger`;
+export const DESIGNATION = `MERN Stack Developer | NextJS | Open Source Contributor | Tech Blogger`;
 
 export const DETAILS = {
-  Residence: 'Pakistan',
-  City: 'Peshawar',
-  Age: '23',
+  Residence: 'India',
+  City: 'Pune',
+  Age: '22',
 };
 
 export const SKILLS = [
   {
     title: 'MERN Stack Developer',
-    level: '75%',
+    level: '85%',
   },
   {
-    title: 'React Developer',
+    title: 'NextJS Developer',
     level: '91%',
   },
   // {
@@ -23,7 +23,7 @@ export const SKILLS = [
   // },
   {
     title: 'Backend Developer',
-    level: '54%',
+    level: '84%',
   },
   {
     title: 'Technical Blogger',
@@ -56,12 +56,12 @@ export const TECH_STACK = [
 ];
 
 export const CONTACTS = {
-  EMAIL: 'iosamajavaid@gmail.com',
-  PHONE: '+923159591822',
+  EMAIL: 'purivaibhav785@gmail.com',
+  PHONE: '+91 9307024077',
 };
 export const SOCIAL_LINKS = {
-  GITHUB: 'https://github.com/osamajavaid',
-  LINKEDIN: 'https://www.linkedin.com/in/iosamajavaid/',
-  TWITTER: 'https://twitter.com/iosamajavaid',
-  FACEBOOK: 'https://www.facebook.com/iosamajavaid',
+  GITHUB: 'https://github.com/purivaibhav',
+  LINKEDIN: 'https://www.linkedin.com/in/vaibhav-puri-182b51375/',
+  TWITTER: 'https://x.com/purivaibhav785',
+  FACEBOOK: 'https://www.facebook.com/',
 };
